@@ -1,0 +1,17 @@
+if SHIELD_OH31
+
+config ZMK_KEYBOARD_NAME
+    default "oh31"
+
+config ZMK_BLE_EXPERIMENTAL_FEATURES
+    default y
+
+config EC11
+    default y
+
+config ZMK_SLEEP
+    default y
+config ZMK_IDLE_SLEEP_TIMEOUT
+    default 1800000
+
+endif # SHIELD_OH31
