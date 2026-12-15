@@ -10,5 +10,8 @@ url: https://github.com/SimBoi/oh31-zmk-config
 features:
   - keys
   - encoder
+  - display
 requires:
   - pro_micro
+exposes:
+  - i2c_oled
