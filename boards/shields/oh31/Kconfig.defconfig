@@ -34,5 +34,6 @@ config LV_Z_BITS_PER_PIXEL
 choice LV_COLOR_DEPTH
     default LV_COLOR_DEPTH_1
 endchoice
+endif
 
 endif # SHIELD_OH31
