@@ -18,6 +18,7 @@ config ZMK_DISPLAY
     default y
 choice ZMK_DISPLAY_WORK_QUEUE
     default ZMK_DISPLAY_WORK_QUEUE_SYSTEM
+endchoice
 config I2C
     default y
 config SSD1306
