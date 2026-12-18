@@ -17,7 +17,7 @@ config ZMK_IDLE_SLEEP_TIMEOUT
 config ZMK_DISPLAY
     default y
 choice ZMK_DISPLAY_WORK_QUEUE
-    default ZMK_DISPLAY_WORK_QUEUE_SYSTEM
+    default ZMK_DISPLAY_WORK_QUEUE_DEDICATED
 endchoice
 config I2C
     default y
