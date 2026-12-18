@@ -19,6 +19,8 @@ config ZMK_DISPLAY
 choice ZMK_DISPLAY_WORK_QUEUE
     default ZMK_DISPLAY_WORK_QUEUE_DEDICATED
 endchoice
+config ZMK_DISPLAY_DEDICATED_THREAD_PRIORITY
+    default 10
 config I2C
     default y
 config SSD1306
