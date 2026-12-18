@@ -27,7 +27,7 @@
         compatible = "zmk,keymap";
 
         default_layer {
-            display-name = "ABC-1";
+            display-name = "AB-1";
             // ---------------------------------------------------------
             //         | BSPC  |   ,   |   .   |   Q   |   `   | CMENU |
             //         |   C   |   S   |   I   |   O   |   F   |  DEL  |
@@ -47,7 +47,7 @@
         };
 
         second_layer {
-            display-name = "ABC-2";
+            display-name = "AB-2";
             // ---------------------------------------------------------
             //         |   #   |   (   |   {   |   [   |       |       |
             //         |   X   |   W   |   U   |   K   |   Z   |       |
